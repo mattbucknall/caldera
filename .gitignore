@@ -1,0 +1,63 @@
+# --- Build directories ---
+build/
+build-*/
+out/
+CMakeFiles/
+CMakeCache.txt
+CMakeScripts/
+Testing/
+compile_commands.json
+CTestTestfile.cmake
+cmake_install.cmake
+install_manifest.txt
+
+# --- Binaries ---
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.lib
+*.a
+*.la
+*.lo
+*.obj
+*.o
+*.out
+*.app
+*.i*86
+*.x86_64
+*.hex
+
+# --- VS Code ---
+.vscode/*
+!.vscode/settings.json
+.vscode-test/
+*.code-workspace
+
+# --- Logs & misc ---
+*.log
+*.tmp
+*.swp
+*~
+*.bak
+
+# --- OS-specific ---
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# --- Ninja / Make ---
+.ninja_deps
+.ninja_log
+Makefile
+
+# --- Other ---
+*.patch

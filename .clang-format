@@ -1,0 +1,8 @@
+BasedOnStyle: LLVM
+ColumnLimit: 120
+IndentWidth: 4
+IndentCaseLabels: false
+IndentCaseBlocks: true
+CaseBlockIdent: 4
+BreakBeforeBraces: Attach
+MaxEmptyLinesToKeep: 2
